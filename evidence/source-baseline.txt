@@ -1,0 +1,4 @@
+Source archive: linkding-master.zip
+Commit recorded in ZIP: 27b7303baf41bb28babc610ac8eaa486e1ddfab5
+Application version: 1.47.0
+Archive SHA-256: f254a207b251271a7a96e3cdf8dd5eb399f7940088345e70d5477817f9825982
