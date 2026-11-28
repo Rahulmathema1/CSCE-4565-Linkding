@@ -19,3 +19,17 @@ browser session.
 Across these checks, the private bookmark appeared only in the owner’s results.
 The reader could see the shared bookmark on the Shared bookmarks page while
 the reader’s personal API collection remained empty.
+
+## Static analysis of bookmark visibility code
+
+We scanned two Python files from linkding 1.47.0, commit `27b7303`.
+The API routes select the query for a personal bookmark request. The query
+code filters bookmarks by owner and applies the sharing settings.
+
+Bandit scanned 534 lines across the two files, reported zero issues, and
+skipped zero files. Screenshots 01–08 document how bookmark visibility
+behaved for the owner, reader, and signed-out visitor.
+
+[API routes](bandit-source/bookmarks/api/routes.py) · [Bookmark queries](bandit-source/bookmarks/queries.py) · [Bandit report](bandit-bookmark-review.txt)
+
+![Bandit terminal output showing 534 lines scanned and zero issues reported](09-bandit-bookmark-review.png)
