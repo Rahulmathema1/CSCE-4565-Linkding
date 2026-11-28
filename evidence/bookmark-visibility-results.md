@@ -30,6 +30,6 @@ Bandit scanned 534 lines across the two files, reported zero issues, and
 skipped zero files. Screenshots 01–08 document how bookmark visibility
 behaved for the owner, reader, and signed-out visitor.
 
-[API routes](evidence/routes.py) · [Bookmark queries](evidence/queries.py) · [Bandit report](bandit-bookmark-review.txt)
+[API routes](./routes.py) · [Bookmark queries](./queries.py) · [Bandit report](./bandit-bookmark-review.txt)
 
-![Bandit terminal output showing 534 lines scanned and zero issues reported](09-bandit-bookmark-review.png)
+![Bandit scan showing 534 lines scanned and zero issues reported](./bandit-bookmark-review.png)
